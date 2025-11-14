@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Programación - Tema Oscuro</title>
+    <link rel="stylesheet" href="./src/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="decorative-element deco-1"></div>
+        <div class="decorative-element deco-2"></div>
+        
+        <div class="quiz-content">
+            <h1>QUIZ DE PROGRAMACIÓN</h1>
+            
+            <!-- Pantalla de inicio -->
+            <div id="start-screen" class="screen active">
+                <div class="welcome-icon">
+                    <img class="imgOne" src="./src/images/questionOne.jpg" alt="Quiz de Programación">
+                </div>
+                <div class="welcome-text">
+                    <p>¡Bienvenido al Quiz de Programación para Principiantes!</p>
+                    <p>Pon a prueba tus conocimientos con estas 30 preguntas sobre conceptos básicos de programación.</p>
+                    <p>Cada 10 preguntas subes de nivel. Debes acertar al menos 6 de 10 para avanzar.</p>
+                    <p>Antes de cada pregunta, encontrarás una breve explicación del concepto para ayudarte a aprender.</p>
+                </div>
+                <button id="start-btn">COMENZAR QUIZ</button>
+            </div>
+            
+            <!-- Pantalla de preguntas -->
+            <div id="quiz-screen" class="screen">
+                <div class="level-indicator" id="level">Nivel 1</div>
+                <div class="progress-text" id="progress">Pregunta 1 de 30</div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="explanation" id="explanation"></div>
+                <div class="question" id="question"></div>
+                <ul class="options" id="options"></ul>
+                <button id="next-btn" disabled>SIGUIENTE</button>
+            </div>
+            
+            <!-- Pantalla de resultados -->
+            <div id="result-screen" class="screen">
+                <div class="result-icon" id="result-icon">🎉</div>
+                <div class="result" id="result-message"></div>
+                <div class="score" id="score"></div>
+                <div class="welcome-text">
+                    <p>¡Gracias por jugar al Quiz de Programación!</p>
+                    <p>¿Quieres intentarlo de nuevo y mejorar tu puntuación?</p>
+                </div>
+                <button id="restart-btn">JUGAR DE NUEVO</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para cuando no pasan el nivel -->
+    <div id="level-fail-modal" class="modal">
+        <div class="modal-content">
+            <h2>❌ No aprobaste el nivel</h2>
+            <img class="level-fail-img" src="./src/images/questionTwo.jpg" alt="No aprobaste el nivel">
+            <p id="fail-message">Debes acertar al menos 6 de 10 preguntas para avanzar al siguiente nivel.</p>
+            <p>¡No te rindas! Inténtalo de nuevo.</p>
+            <button id="retry-level-btn">REINTENTAR NIVEL</button>
+        </div>
+    </div>
+
+<script src="./src/js/app.js"></script>
+
+</body>
+</html>
